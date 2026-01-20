@@ -1,0 +1,71 @@
+{
+  "loading": "Loading",
+  "enter": "Enter",
+  "role": "Role",
+  "agency": "Agency",
+  "completed": "Completed",
+  "riconoscimenti": "Awards",
+  "close": "Close",
+  "close project": "Close this project",
+  "go to project": "Go to",
+  "intro": {
+    "p1": {
+      "l1": "Building digital products & websites",
+      "l2": "with 8+ years of tech experience"
+    },
+    "p2": {
+      "l1": "WordPress, video editing & cybersecurity",
+      "l2": "plus expert information gathering"
+    },
+    "p3": {
+      "l1": "Digital products entrepreneur"
+    },
+    "p4": {
+      "l1": "Hey, I'm Shaheer!"
+    },
+    "scroll_cta": {
+      "line1": "Scroll down",
+      "line2": "to learn more"
+    }
+  },
+  "portfolio": {
+    "intro": [
+      "I craft",
+      "interactive digital<br />experiences.",
+      "From information architecture, to researching UI elements, to maniacally curating interactions.",
+      "Plus, my first love, program optimization."
+    ],
+    "portfolio": [
+      "Projects",
+      "I have collaborated with companies such as: <strong>Nexi</strong>, <strong>Sky</strong>, <strong>Fastweb</strong>, <strong>IBL</strong>, <strong>Generali</strong>, <strong>Corner</strong>, <strong>AMDL Circle</strong>.<br /><br />",
+      "Here are some of my most relevant projects."
+    ]
+  },
+  "about": {
+    "intro": [
+      "With over 8 years of experience in the tech industry.",
+      "I specialise in WordPress development, video editing and cybersecurity.",
+      "I excel at information gathering and research to deliver insights that drive success.",
+      "I run a digital products business offering premium Notion templates, courses, bundles and cost‑effective subscriptions like ChatGPT, ElevenLabs and Google Gemini.",
+      "Let's work together to create something amazing."
+    ],
+    "clan_title": ["Services", "Expertise"],
+    "clan": [
+      "<strong>WordPress development</strong>: designing and developing responsive websites that are easy to manage and maintain.",
+      "<strong>Video editing</strong>: crafting engaging stories and dynamic visuals to captivate audiences.",
+      "<strong>Cybersecurity</strong>: protecting digital assets through best practices and continuous learning.",
+      "Information gathering & sourcing: researching premium Notion templates, courses, bundles and subscriptions like ChatGPT, ElevenLabs and Google Gemini to deliver affordable value."
+    ],
+    "method_title": "Approach<br /><pre>&</pre>Commitment",
+    "method": [
+      "My goal is to craft top‑notch digital products tailored to each client's needs.<br />Your vision, my execution.",
+      "I emphasise quality, usability and security<br />across all my work.",
+      "Continuous learning and experimentation<br />fuel my creativity.",
+      "Let's build something great together."
+    ]
+  },
+  "contact": {
+    "intro": "Feel free to drop me an email at",
+    "social_intro": "You can also find me on"
+  }
+}
